@@ -2,10 +2,13 @@
   "name": "silver-shield-hackathon",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "bash scripts/with-node.sh ./node_modules/.bin/next dev",
+    "build": "bash scripts/with-node.sh ./node_modules/.bin/next build",
+    "start": "bash scripts/with-node.sh ./node_modules/.bin/next start",
     "lint": "eslint"
   },
   "dependencies": {
